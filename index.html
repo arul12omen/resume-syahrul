@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Syahrul Fath — Backend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300&family=Bebas+Neue&family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SCANLINE OVERLAY -->
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" onclick="closeMobileNav()">✕</button>
+    <a href="#about" onclick="closeMobileNav()">_tentang</a>
+    <a href="#experience" onclick="closeMobileNav()">_kerja</a>
+    <a href="#education" onclick="closeMobileNav()">_pendidikan</a>
+    <a href="#projects" onclick="closeMobileNav()">_proyek</a>
+    <a href="#skills" onclick="closeMobileNav()">_skills</a>
+    <a href="#contact" onclick="closeMobileNav()">_kontak</a>
+  </div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">[</span>SF<span class="logo-bracket">]</span>
+      <span class="logo-cursor">▊</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about"><span class="nav-num">01.</span>Tentang</a></li>
+      <li><a href="#experience"><span class="nav-num">02.</span>Kerja</a></li>
+      <li><a href="#education"><span class="nav-num">03.</span>Pendidikan</a></li>
+      <li><a href="#projects"><span class="nav-num">04.</span>Proyek</a></li>
+      <li><a href="#skills"><span class="nav-num">05.</span>Skills</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">./kontak</a>
+    <button class="hamburger" onclick="openMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <!-- Animated grid background -->
+    <div class="grid-bg" aria-hidden="true"></div>
+    <!-- Glowing orbs -->
+    <div class="orb orb-1" aria-hidden="true"></div>
+    <div class="orb orb-2" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-tag reveal-up">
+          <span class="tag-dot"></span>
+          Available for Work
+        </div>
+
+        <div class="hero-greeting reveal-up delay-1">
+          <span class="greet-line">// Hello, World!</span>
+        </div>
+
+        <h1 class="hero-name reveal-up delay-2">
+          <span class="name-line1">SYAHRUL</span>
+          <span class="name-line2">FATH<span class="name-accent">.</span></span>
+        </h1>
+
+        <div class="hero-role reveal-up delay-3">
+          <span class="role-prefix">&lt;</span>
+          <span class="typing-text" id="typingEl">Backend Developer</span>
+          <span class="role-suffix"> /&gt;</span>
+        </div>
+
+        <p class="hero-desc reveal-up delay-4">
+          Backend Developer dengan pengalaman membangun CMS, RESTful API, dan aplikasi berbasis
+          <span class="hl">Laravel</span> serta <span class="hl">CodeIgniter</span>.
+          Terbiasa menggunakan SQL Server, Flutter, dan integrasi API untuk membangun sistem
+          yang scalable, responsif, dan user-friendly.
+        </p>
+
+        <div class="hero-btns reveal-up delay-5">
+          <a href="#projects" class="btn-primary">
+            <span>Lihat Proyek</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#contact" class="btn-ghost">./kontak_saya</a>
+        </div>
+
+        <div class="hero-stats reveal-up delay-5">
+          <div class="stat-item">
+            <span class="stat-val">3+</span>
+            <span class="stat-key">// tahun belajar</span>
+          </div>
+          <div class="stat-sep">|</div>
+          <div class="stat-item">
+            <span class="stat-val">3</span>
+            <span class="stat-key">// proyek ML</span>
+          </div>
+          <div class="stat-sep">|</div>
+          <div class="stat-item">
+            <span class="stat-val">3.50</span>
+            <span class="stat-key">// ipk</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right reveal-right">
+        <div class="photo-container">
+          <div class="photo-frame">
+            <img src="photo_syahrul.jpg" alt="Syahrul Fath" class="hero-photo">
+            <div class="photo-overlay"></div>
+          </div>
+          <!-- Corner brackets -->
+          <div class="corner tl"></div>
+          <div class="corner tr"></div>
+          <div class="corner bl"></div>
+          <div class="corner br"></div>
+          <!-- Floating chips -->
+          <div class="chip chip-1">
+            <span class="chip-dot green"></span> Laravel
+          </div>
+          <div class="chip chip-2">
+            <span class="chip-dot cyan"></span> Flutter
+          </div>
+          <div class="chip chip-3">
+            <span class="chip-dot orange"></span> SQL Server
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Terminal bottom bar -->
+    <div class="terminal-bar">
+      <span class="tb-item"><span class="tb-accent">●</span> main</span>
+      <span class="tb-sep">│</span>
+      <span class="tb-item">Bandung, Jawa Barat</span>
+      <span class="tb-sep">│</span>
+      <span class="tb-item">syahrll.fath6@gmail.com</span>
+      <span class="tb-sep">│</span>
+      <span class="tb-item" id="tb-time"></span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="sec-header reveal-up">
+        <span class="sec-num">01</span>
+        <h2 class="sec-title">Tentang_Saya<span class="blink">▊</span></h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <div class="code-block">
+            <div class="code-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="file-name">about.js</span>
+            </div>
+            <div class="code-body">
+              <div class="code-line"><span class="kw">const</span> <span class="var">developer</span> <span class="op">=</span> {</div>
+              <div class="code-line pl">  <span class="prop">nama</span><span class="op">:</span> <span class="str">"Syahrul Fath"</span>,</div>
+              <div class="code-line pl">  <span class="prop">lokasi</span><span class="op">:</span> <span class="str">"Bandung, Jawa Barat"</span>,</div>
+              <div class="code-line pl">  <span class="prop">email</span><span class="op">:</span> <span class="str">"syahrll.fath6@gmail.com"</span>,</div>
+              <div class="code-line pl">  <span class="prop">telpon</span><span class="op">:</span> <span class="str">"+621356977431"</span>,</div>
+              <div class="code-line pl">  <span class="prop">spesialisasi</span><span class="op">:</span> [</div>
+              <div class="code-line pl2">    <span class="str">"Backend Development"</span>,</div>
+              <div class="code-line pl2">    <span class="str">"Mobile Development"</span>,</div>
+              <div class="code-line pl2">    <span class="str">"RESTful API"</span>,</div>
+              <div class="code-line pl2">    <span class="str">"Machine Learning Apps"</span></div>
+              <div class="code-line pl">  ],</div>
+              <div class="code-line pl">  <span class="prop">status</span><span class="op">:</span> <span class="green-t">"Open to Work ✓"</span></div>
+              <div class="code-line">};</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-info reveal-right">
+          <p class="about-desc">
+            Seorang Backend Developer fresh graduate yang bersemangat dalam membangun solusi digital.
+            Berpengalaman dalam pengembangan web menggunakan <strong>Laravel</strong> dan <strong>CodeIgniter</strong>,
+            serta pengembangan mobile dengan <strong>Flutter</strong>.
+          </p>
+          <p class="about-desc">
+            Memiliki ketertarikan pada <strong>Machine Learning</strong> yang diterapkan ke dalam aplikasi mobile,
+            terbukti dari beberapa proyek prediksi berbasis algoritma SVM dan Random Forest.
+          </p>
+          <div class="info-grid">
+            <div class="info-row">
+              <span class="info-key">$ lokasi</span>
+              <span class="info-val">Bandung, Jawa Barat 🇮🇩</span>
+            </div>
+            <div class="info-row">
+              <span class="info-key">$ email</span>
+              <span class="info-val">syahrll.fath6@gmail.com</span>
+            </div>
+            <div class="info-row">
+              <span class="info-key">$ pendidikan</span>
+              <span class="info-val">D3 Teknik Informatika — ULBI</span>
+            </div>
+            <div class="info-row">
+              <span class="info-key">$ ipk</span>
+              <span class="info-val green-t">3.50 / 4.00</span>
+            </div>
+            <div class="info-row">
+              <span class="info-key">$ status</span>
+              <span class="info-val"><span class="status-dot"></span> Open to Work</span>
+            </div>
+          </div>
+          <div class="about-links">
+            <a href="tel:+621356977431" class="link-pill">📞 Telepon</a>
+            <a href="mailto:syahrll.fath6@gmail.com" class="link-pill">✉️ Email</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <div class="sec-header reveal-up">
+        <span class="sec-num">02</span>
+        <h2 class="sec-title">Pengalaman_Kerja</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="exp-wrapper">
+        <div class="exp-card featured reveal-up">
+          <div class="exp-badge">Pengalaman Terbaru</div>
+          <div class="exp-header">
+            <div class="exp-left">
+              <div class="exp-company">PT Primalogic Global Teknologi</div>
+              <div class="exp-role">Web Developer — Magang</div>
+              <div class="exp-loc">📍 Jakarta Selatan, Indonesia</div>
+            </div>
+            <div class="exp-date-wrap">
+              <span class="exp-date">Mar 2025 — May 2025</span>
+              <span class="exp-type">Full-time Intern</span>
+            </div>
+          </div>
+
+          <div class="exp-divider"></div>
+
+          <div class="exp-body">
+            <div class="exp-task-group">
+              <div class="task-label">// Migrasi Aplikasi</div>
+              <div class="task-item">
+                <span class="task-arrow">→</span>
+                Melakukan migrasi aplikasi <strong>DAPENBIIP</strong> dari <span class="chip-inline ci3">CodeIgniter 3</span> ke <span class="chip-inline ci4">CodeIgniter 4</span> untuk meningkatkan maintainability dan keamanan sistem.
+              </div>
+              <div class="task-item">
+                <span class="task-arrow">→</span>
+                Mengembangkan fitur <strong>CMS Manajemen Download</strong> untuk pengelolaan dokumen secara lebih efisien.
+              </div>
+            </div>
+            <div class="exp-task-group">
+              <div class="task-label">// Tech Stack yang Digunakan</div>
+              <div class="task-item">
+                <span class="task-arrow">→</span>
+                Frontend: <strong>Bootstrap</strong> + <strong>JavaScript</strong> | Backend: <strong>SQL Server</strong> | API Testing: <strong>Postman</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="exp-stack">
+            <span class="stack-tag">CodeIgniter 4</span>
+            <span class="stack-tag">SQL Server</span>
+            <span class="stack-tag">Bootstrap</span>
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">Postman</span>
+            <span class="stack-tag">PHP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="container">
+      <div class="sec-header reveal-up">
+        <span class="sec-num">03</span>
+        <h2 class="sec-title">Pendidikan</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="edu-card reveal-up">
+        <div class="edu-top">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-main">
+            <div class="edu-degree">Diploma — D3 Teknik Informatika</div>
+            <div class="edu-school">Universitas Logistik dan Bisnis Internasional (ULBI)</div>
+            <div class="edu-loc">📍 Kota Bandung</div>
+          </div>
+          <div class="edu-side">
+            <div class="edu-period">Sep 2022 — Nov 2025</div>
+            <div class="edu-gpa-box">
+              <span class="gpa-label">IPK</span>
+              <span class="gpa-val">3.50</span>
+              <span class="gpa-max">/ 4.00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-gpa-bar-wrap">
+          <div class="edu-gpa-track">
+            <div class="edu-gpa-fill" style="--pct:87.5%"></div>
+          </div>
+          <span class="edu-gpa-pct">87.5%</span>
+        </div>
+
+        <div class="edu-achievements">
+          <div class="ach-title">// Pencapaian</div>
+          <div class="ach-grid">
+            <div class="ach-item">
+              <span class="ach-icon">🎤</span>
+              <span>Menjadi <strong>Narasumber</strong> dalam kegiatan Pengabdian Kepada Masyarakat (PKM) — Program Pelatihan dan Pendampingan Sidang Program Magang di SMK Negeri 11 Bandung.</span>
+            </div>
+            <div class="ach-item">
+              <span class="ach-icon">🏅</span>
+              <span>Terpilih sebagai <strong>Mentor PKKMB 2024</strong> — Pengenalan Kehidupan Kampus bagi Mahasiswa Baru.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS, CERTS & SKILLS -->
+  <section id="projects">
+    <div class="container">
+      <div class="sec-header reveal-up">
+        <span class="sec-num">04</span>
+        <h2 class="sec-title">Proyek &amp; Sertifikasi</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <!-- Projects -->
+      <div class="subsec-label reveal-up">// proyek.list</div>
+      <div class="projects-grid">
+
+        <div class="proj-card reveal-up">
+          <div class="proj-num">01</div>
+          <div class="proj-thumb p1">
+            <span class="proj-emoji">🏥</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-year">2024</div>
+            <div class="proj-name">Website Pendaftaran Pasien Klinik Pratama</div>
+            <p class="proj-desc">Sistem pendaftaran pasien berbasis web untuk membantu proses administrasi dan pengelolaan data pasien secara lebih efisien.</p>
+            <div class="proj-tags">
+              <span class="ptag">Web App</span>
+              <span class="ptag">Healthcare</span>
+              <span class="ptag accent">PHP / Laravel</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card reveal-up delay-1">
+          <div class="proj-num">02</div>
+          <div class="proj-thumb p2">
+            <span class="proj-emoji">🧠</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-year">2025</div>
+            <div class="proj-name">Aplikasi Prediksi Tingkat Stres Akademik</div>
+            <p class="proj-desc">Mobile app berbasis Flutter menggunakan algoritma <strong>SVM</strong>, backend API, dan database SQLite. Memprediksi tingkat stres mahasiswa semester akhir.</p>
+            <div class="proj-tags">
+              <span class="ptag">Flutter</span>
+              <span class="ptag">Machine Learning</span>
+              <span class="ptag accent">SVM</span>
+              <span class="ptag">SQLite</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card reveal-up delay-2">
+          <div class="proj-num">03</div>
+          <div class="proj-thumb p3">
+            <span class="proj-emoji">💊</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-year">2025</div>
+            <div class="proj-name">Aplikasi Prediksi Risiko Diabetes</div>
+            <p class="proj-desc">Mobile app menggunakan <strong>Random Forest</strong> untuk sistem prediksi risiko diabetes berbasis machine learning.</p>
+            <div class="proj-tags">
+              <span class="ptag">Flutter</span>
+              <span class="ptag">Machine Learning</span>
+              <span class="ptag accent">Random Forest</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Certifications -->
+      <div class="subsec-label reveal-up" style="margin-top:4rem;">// sertifikasi.list</div>
+      <div class="certs-list">
+
+        <div class="cert-row reveal-up">
+          <div class="cert-icon-wrap bnsp">🏛️</div>
+          <div class="cert-info">
+            <div class="cert-name">Sertifikasi Jaringan Komputer — BNSP</div>
+            <div class="cert-detail">Sertifikat Kompetensi BNSP sebagai <strong>Teknisi Muda Jaringan Komputer</strong>. Kompetensi instalasi, konfigurasi, dan troubleshooting jaringan komputer dasar serta pengelolaan perangkat jaringan sesuai standar profesional nasional.</div>
+            <div class="cert-issued">Issued: 2025</div>
+          </div>
+          <span class="cert-badge active">✓ Aktif</span>
+        </div>
+
+        <div class="cert-row reveal-up delay-1">
+          <div class="cert-icon-wrap ai">🤖</div>
+          <div class="cert-info">
+            <div class="cert-name">AI and Automation Bootcamp</div>
+            <div class="cert-detail">Fokus pada <strong>Generative AI</strong>, optimalisasi ChatGPT, AI development, no-code web builder, serta automasi workflow menggunakan <strong>n8n</strong> untuk integrasi Google Form, Google Sheets, email, media sosial, dan pembuatan chatbot berbasis AI.</div>
+            <div class="cert-issued">Bootcamp Certificate</div>
+          </div>
+          <span class="cert-badge active">✓ Aktif</span>
+        </div>
+
+        <div class="cert-row reveal-up delay-2">
+          <div class="cert-icon-wrap work">💼</div>
+          <div class="cert-info">
+            <div class="cert-name">Sertifikasi Magang — PT Primalogic Global Teknologi</div>
+            <div class="cert-detail">Mengembangkan fitur <strong>manajemen download</strong> dalam proyek migrasi aplikasi DAPENBIIP di PT Primalogic Global Teknologi.</div>
+            <div class="cert-issued">Issued: May 2025</div>
+          </div>
+          <span class="cert-badge active">✓ Aktif</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="sec-header reveal-up">
+        <span class="sec-num">05</span>
+        <h2 class="sec-title">Kemampuan</h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="skills-layout">
+
+        <div class="skills-col reveal-up">
+          <div class="skill-group-label">// hard_skills</div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="sb-header">
+                <span class="sb-name">Laravel</span>
+                <span class="sb-lvl">Advanced</span>
+              </div>
+              <div class="sb-track"><div class="sb-fill" style="--w:88%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-header">
+                <span class="sb-name">CodeIgniter 3 / 4</span>
+                <span class="sb-lvl">Advanced</span>
+              </div>
+              <div class="sb-track"><div class="sb-fill" style="--w:90%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-header">
+                <span class="sb-name">Flutter / Dart</span>
+                <span class="sb-lvl">Intermediate</span>
+              </div>
+              <div class="sb-track"><div class="sb-fill" style="--w:78%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-header">
+                <span class="sb-name">RESTful API</span>
+                <span class="sb-lvl">Advanced</span>
+              </div>
+              <div class="sb-track"><div class="sb-fill" style="--w:85%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-header">
+                <span class="sb-name">SQL Server / SQLite</span>
+                <span class="sb-lvl">Intermediate</span>
+              </div>
+              <div class="sb-track"><div class="sb-fill" style="--w:80%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-header">
+                <span class="sb-name">PHP</span>
+                <span class="sb-lvl">Advanced</span>
+              </div>
+              <div class="sb-track"><div class="sb-fill" style="--w:88%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-header">
+                <span class="sb-name">JavaScript</span>
+                <span class="sb-lvl">Intermediate</span>
+              </div>
+              <div class="sb-track"><div class="sb-fill" style="--w:72%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-header">
+                <span class="sb-name">Bootstrap</span>
+                <span class="sb-lvl">Advanced</span>
+              </div>
+              <div class="sb-track"><div class="sb-fill" style="--w:85%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-header">
+                <span class="sb-name">Git / GitHub</span>
+                <span class="sb-lvl">Intermediate</span>
+              </div>
+              <div class="sb-track"><div class="sb-fill" style="--w:75%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-header">
+                <span class="sb-name">Postman</span>
+                <span class="sb-lvl">Intermediate</span>
+              </div>
+              <div class="sb-track"><div class="sb-fill" style="--w:80%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-col-right">
+
+          <div class="soft-card reveal-right">
+            <div class="skill-group-label">// soft_skills</div>
+            <div class="soft-grid">
+              <div class="soft-item">
+                <span class="soft-ico">💡</span>
+                <span>Pemecahan Masalah</span>
+              </div>
+              <div class="soft-item">
+                <span class="soft-ico">🗣️</span>
+                <span>Komunikasi</span>
+              </div>
+              <div class="soft-item">
+                <span class="soft-ico">🤝</span>
+                <span>Kerjasama Tim</span>
+              </div>
+              <div class="soft-item">
+                <span class="soft-ico">🔗</span>
+                <span>Kolaborasi</span>
+              </div>
+              <div class="soft-item">
+                <span class="soft-ico">✅</span>
+                <span>Tanggung Jawab</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-stack-card reveal-right delay-1">
+            <div class="skill-group-label">// tech_stack</div>
+            <div class="tech-cloud">
+              <span class="tech-bubble t1">Laravel</span>
+              <span class="tech-bubble t2">CodeIgniter</span>
+              <span class="tech-bubble t1">Flutter</span>
+              <span class="tech-bubble t3">PHP</span>
+              <span class="tech-bubble t2">SQL Server</span>
+              <span class="tech-bubble t3">JavaScript</span>
+              <span class="tech-bubble t1">RESTful API</span>
+              <span class="tech-bubble t2">Bootstrap</span>
+              <span class="tech-bubble t3">Git</span>
+              <span class="tech-bubble t1">Postman</span>
+              <span class="tech-bubble t2">SQLite</span>
+              <span class="tech-bubble t3">n8n</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="contact-inner reveal-up">
+        <div class="sec-header" style="margin-bottom:1rem">
+          <span class="sec-num">06</span>
+          <h2 class="sec-title">Kontak</h2>
+          <div class="sec-line"></div>
+        </div>
+        <p class="contact-sub">
+          Terbuka untuk peluang kerja, kolaborasi proyek, atau sekadar diskusi teknologi.<br>
+          <span class="hl">Jangan ragu untuk menghubungi!</span>
+        </p>
+
+        <div class="contact-grid">
+          <a href="tel:+621356977431" class="contact-card">
+            <div class="cc-top">
+              <span class="cc-ico">📞</span>
+              <span class="cc-lbl">// telepon</span>
+            </div>
+            <div class="cc-val">+62 135-697-7431</div>
+          </a>
+          <a href="mailto:syahrll.fath6@gmail.com" class="contact-card">
+            <div class="cc-top">
+              <span class="cc-ico">✉️</span>
+              <span class="cc-lbl">// email</span>
+            </div>
+            <div class="cc-val">syahrll.fath6@gmail.com</div>
+          </a>
+          <div class="contact-card">
+            <div class="cc-top">
+              <span class="cc-ico">📍</span>
+              <span class="cc-lbl">// lokasi</span>
+            </div>
+            <div class="cc-val">Bandung, Jawa Barat</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-left">
+      <span class="footer-logo">[SF]<span class="blink">▊</span></span>
+      <span class="footer-name">Syahrul Fath</span>
+    </div>
+    <div class="footer-mid">© 2025 · D3 Teknik Informatika · ULBI</div>
+    <div class="footer-right">
+      <span class="footer-status"><span class="status-dot"></span> Available</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
